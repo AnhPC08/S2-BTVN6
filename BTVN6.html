@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Hồ sơ cá nhân</h1>
+    <fieldset>
+      <legend>Thông tin cá nhân</legend>
+      <label for="name">Tên: </label>
+      <input id="name" type="text" placeholder="Họ và Tên..." /> <br /><br />
+      <label for="birthday">Ngày Sinh: </label>
+      <input id="birthday" type="date" />
+    </fieldset>
+    <br />
+    <fieldset>
+      <legend>Thông tin liên hệ</legend>
+      <label for="mail">Email: </label>
+      <input id="mail" placeholder="example@gmai.com" /> <br /><br />
+      <label for="number">SĐT: </label>
+      <input
+        id="number"
+        type="number"
+        pattern="[0][1-9][0-9]{8}"
+        title="Số điện thoại bắt đầu bằng số 0, số thứ hai phải từ 1-9"
+        placeholder="0912345645"
+      />
+    </fieldset>
+    <br />
+    <label for="note">Ghi chú bổ xung</label> <br />
+    <textarea
+      id="note"
+      rows="7"
+      cols="30"
+      placeholder="Nhập ghi chú của bạn tại đây..."
+    ></textarea>
+    <br />
+    <button type="submit">Lưu hồ sơ</button>
+  </body>
+</html>
